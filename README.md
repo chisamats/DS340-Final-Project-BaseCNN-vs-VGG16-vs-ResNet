@@ -1,0 +1,1 @@
+This code compares two neural networks - a base convolutional NN and a VGG-16 transfer learning model trained on ImageNet - that were trained to classify images of ten NBA players. The relevant code is in the DS340_Final_Project.ipynb file, which also loads the data from the testing and training directories, which have 100 and 1000 images respectively of the players.
